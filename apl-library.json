@@ -1,0 +1,20 @@
+{
+  "name": "graph_retriever",
+  "package": "graph-retriever",
+  "version": "1.0.0",
+  "title": "مكتبة graph_retriever — مكتبة graph_retriever للغة APL للغة APL",
+  "description": "مكتبة graph_retriever للغة APL. كلمات عربية للغة APL تلف حزمة graph_retriever.",
+  "entry": "graph_retriever_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "graph-retriever"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "graph_retriever"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-graph_retriever"
+}
